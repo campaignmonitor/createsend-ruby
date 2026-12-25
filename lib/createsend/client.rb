@@ -66,7 +66,7 @@ module CreateSend
 
     # Gets the lists across a client, to which a subscriber with a particular
     # email address belongs.
-    # email_address - A String representing the subcriber's email address
+    # email_address - A String representing the subscriber's email address
     def lists_for_email(email_address)
       options = { :query => { :email => email_address } }
       response = get 'listsforemail', options
@@ -116,7 +116,7 @@ module CreateSend
       post "suppress", options
     end
 
-    # Unsuppresses an email address by removing it from the the client's
+    # Unsuppresses an email address by removing it from the client's
     # suppression list
     def unsuppress(email)
       options = { :query => { :email => email }, :body => '' }
