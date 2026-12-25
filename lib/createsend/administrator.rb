@@ -27,7 +27,7 @@ module CreateSend
       Hashie::Mash.new(response)
     end
 
-    # Updates the administator details.
+    # Updates the administrator details.
     def update(new_email_address, name)
       options = {
         :query => { :email => @email_address },

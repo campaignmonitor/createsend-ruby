@@ -118,7 +118,7 @@ module CreateSend
       response.map{|item| Hashie::Mash.new(item)}
     end
 
-    # Retrieves the lists and segments to which this campaaign will
+    # Retrieves the lists and segments to which this campaign will
     # be (or was) sent.
     def lists_and_segments
       response = get "listsandsegments", {}

@@ -18,7 +18,7 @@ module CreateSend
       Hashie::Mash.new(response)
     end
 
-    # Adds a person to the client. Password is optional. If ommitted, an
+    # Adds a person to the client. Password is optional. If omitted, an
     # email invitation will be sent to the person
     def self.add(auth, client_id, email_address, name, access_level, password)
       options = { :body => {
